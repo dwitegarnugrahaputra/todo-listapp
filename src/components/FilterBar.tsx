@@ -30,3 +30,6 @@ export const FilterBar: React.FC<FilterBarProps> = ({ currentFilter, onFilterCha
     </div>
   );
 };
+
+
+// finisging
